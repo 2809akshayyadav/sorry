@@ -1,7 +1,0 @@
-services:
-  sorry:
-    build: .
-    container_name: sorry-surveksha
-    ports:
-      - "8091:80"
-    restart: unless-stopped
